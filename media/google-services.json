@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "6700154371",
+    "firebase_url": "https://duong-sinh-hoa-nhan-default-rtdb.firebaseio.com",
+    "project_id": "duong-sinh-hoa-nhan",
+    "storage_bucket": "duong-sinh-hoa-nhan.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:6700154371:android:09727e22108be420e5d836",
+        "android_client_info": {
+          "package_name": "duongsinhhoanhan.ezs"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAew2ObelwLltvtWmhjNjsmmzsOntpB0eI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
